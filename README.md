@@ -1,21 +1,19 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:063b45,100:00d4aa&height=220&section=header&text=ram0777-dev&fontSize=48&fontColor=ffffff&desc=Computer%20Science%20Student%20%7C%20Java%20Backend%20Developer&descSize=16&descAlignY=65)
+﻿![Rama Sai Durga - developer portfolio](assets/hero.svg)
 
-### Computer Science Student · Java Backend Developer
+<table><tr><td><img src="assets/profile-photo.jpg" width="180" alt="Portrait of Rama Sai Durga"></td><td><h2>Hello, I am Rama</h2><p>Computer science student and Java backend developer, learning Japanese.</p><p>My projects explore web workflows and emergency response tools.</p><p><strong>Working with:</strong> Java, Python and TypeScript</p></td></tr></table>
 
-Learning Japanese 🇯🇵
+## Selected work
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<table><tr><td width="50%"><a href="https://github.com/ram0777-git/earth-guardian-ai"><img src="assets/earth-guardian.svg" alt="Illustration for Earth Guardian AI"></a><br><strong>Earth Guardian AI</strong><br>Disaster monitoring and emergency response: risk analysis, alerts, volunteer coordination and a copilot.<br><sub>TypeScript · React/Vite · Express · PostgreSQL</sub><br><a href="https://github.com/ram0777-git/earth-guardian-ai">Explore repository →</a></td><td width="50%"><a href="https://github.com/ram0777-git/veridantai-fullstack-internship"><img src="assets/internship.svg" alt="Illustration for Fullstack Internship"></a><br><strong>Veridantai Fullstack Internship</strong><br>A Flask intern profile and JSON API, alongside student  registration CRUD.<br><sub>Python · Flask · Web</sub><br><a href="https://github.com/ram0777-git/veridantai-fullstack-internship">Explore repository →</a></td></tr></table>
 
-## 👋 About me
+## Toolkit
 
-I'm a computer science student and Java backend developer. I'm also learning Japanese.
+`Java`  `Python`  `TypeScript`  `Flask`  `React`  `Express`  `PostgreSQL`
 
-## 🚀 Featured projects
+## Activity
 
-[**VeridantAI Full Stack Internship**](https://github.com/ram0777-git/veridantai-fullstack-internship) — Flask intern profile app · Python
+See the contribution graph below and explore my [repositories](https://github.com/ram0777-git?tab=repositories) for the work in progress.
 
-[**Earth Guardian AI**](https://github.com/ram0777-git/earth-guardian-ai) — TypeScript project
+---
+<sub>Built with curiosity · Always learning</sub>
 
-## 📊 GitHub at a glance
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ram0777-git&show_icons=true&theme=tokyonight&hide_border=true)
