@@ -1,6 +1,8 @@
-﻿![Rama Sai Durga - developer portfolio](assets/hero.svg)
+﻿![Ramanugula Rama Sai Durga - developer portfolio](assets/rama-hero.svg)
 
-<table><tr><td><img src="assets/profile-photo.jpg" width="180" alt="Portrait of Rama Sai Durga"></td><td><h2>Hello, I am Rama</h2><p>Computer science student and Java backend developer, learning Japanese.</p><p>My projects explore web workflows and emergency response tools.</p><p><strong>Working with:</strong> Java, Python and TypeScript</p></td></tr></table>
+## About
+
+Computer Science undergraduate at Raghu Engineering College and Full Stack Development Intern at Veridant AI Solution. Focused on Java backend development, OOP, SQL and DSA, while learning Japanese.
 
 ## Selected work
 
