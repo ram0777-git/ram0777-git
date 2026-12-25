@@ -12,10 +12,16 @@ Earth Guardian AI brings together disaster risk analysis, alerts and volunteer c
 
 ![Toolkit](assets/rama-toolkit.svg)
 
-## A year of building
+![A year of building](assets/rama-title-commits.svg)
 
 ![GitHub contributions](assets/contribution-snake.svg)
 
----
-<sub>Built with curiosity · Always learning</sub>
+![Experience and learning](assets/rama-title-learning.svg)
 
+![Education, experience and goals](assets/rama-learning.svg)
+
+![Connect](assets/rama-title-connect.svg)
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-07544D?style=for-the-badge)](https://rama-portfolio-puce.vercel.app) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-087F73?style=for-the-badge)](https://www.linkedin.com/in/ramanugula-rama-sai-durga/) [![Instagram](https://img.shields.io/badge/INSTAGRAM-07544D?style=for-the-badge)](https://www.instagram.com/r_a_m_0_7_7_7/) [![GitHub](https://img.shields.io/badge/GITHUB-087F73?style=for-the-badge)](https://github.com/ram0777-git)
+
+![Rama Sai Durga](assets/rama-footer-signature-v2.svg)
