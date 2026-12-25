@@ -4,9 +4,13 @@
 
 ![About Rama and selected work](assets/rama-about.svg)
 
-[![Earth Guardian AI](https://raw.githubusercontent.com/ram0777-git/ram0777-git/8cfc54b/assets/earth-guardian.svg)](https://github.com/ram0777-git/earth-guardian-ai)
+[![Earth Guardian AI](assets/rama-earth-v2.svg)](https://github.com/ram0777-git/earth-guardian-ai)
 
-[![Fullstack Internship](https://raw.githubusercontent.com/ram0777-git/ram0777-git/8cfc54b/assets/internship.svg)](https://github.com/ram0777-git/veridantai-fullstack-internship)
+[![Repository](https://img.shields.io/badge/REPOSITORY-EARTH-087F73?style=for-the-badge&logo=github)](https://github.com/ram0777-git/earth-guardian-ai)
+
+[![Fullstack Internship](assets/rama-internship-v2.svg)](https://github.com/ram0777-git/veridantai-fullstack-internship)
+
+[![Repository](https://img.shields.io/badge/REPOSITORY-INTERNSHIP-07544D?style=for-the-badge&logo=github)](https://github.com/ram0777-git/veridantai-fullstack-internship)
 
 Earth Guardian AI brings together disaster risk analysis, alerts and volunteer coordination. The VeridantAI internship project includes a Flask profile, JSON API and student registration CRUD.
 
