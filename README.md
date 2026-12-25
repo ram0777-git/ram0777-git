@@ -6,7 +6,9 @@ Computer Science undergraduate at Raghu Engineering College and Full Stack Devel
 
 ## Selected work
 
-<table><tr><td width="50%"><a href="https://github.com/ram0777-git/earth-guardian-ai"><img src="assets/earth-guardian.svg?v=green" alt="Illustration for Earth Guardian AI"></a><br><strong>Earth Guardian AI</strong><br>Disaster monitoring and emergency response: risk analysis, alerts, volunteer coordination and a copilot.<br><sub>TypeScript · React/Vite · Express · PostgreSQL</sub><br><a href="https://github.com/ram0777-git/earth-guardian-ai">Explore repository →</a></td><td width="50%"><a href="https://github.com/ram0777-git/veridantai-fullstack-internship"><img src="assets/internship.svg?v=green" alt="Illustration for Fullstack Internship"></a><br><strong>Veridantai Fullstack Internship</strong><br>A Flask intern profile and JSON API, alongside student  registration CRUD.<br><sub>Python · Flask · Web</sub><br><a href="https://github.com/ram0777-git/veridantai-fullstack-internship">Explore repository →</a></td></tr></table>
+| [![Earth Guardian AI](https://raw.githubusercontent.com/ram0777-git/ram0777-git/8cfc54b/assets/earth-guardian.svg)](https://github.com/ram0777-git/earth-guardian-ai) | [![Fullstack Internship](https://raw.githubusercontent.com/ram0777-git/ram0777-git/8cfc54b/assets/internship.svg)](https://github.com/ram0777-git/veridantai-fullstack-internship) |
+| :--- | :--- |
+| **Earth Guardian AI** — Disaster monitoring and emergency response: risk analysis, alerts, volunteer coordination and a copilot. TypeScript · React/Vite · Express · PostgreSQL | **Veridantai Fullstack Internship** — A Flask intern profile and JSON API, alongside student registration CRUD. Python · Flask · Web; includes validation, search, pagination and SQLAlchemy CRUD |
 
 ## Toolkit
 
