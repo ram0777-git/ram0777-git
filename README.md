@@ -1,4 +1,4 @@
-﻿![Ramanugula Rama Sai Durga - developer portfolio](assets/rama-hero.svg)
+![Ramanugula Rama Sai Durga - developer portfolio](assets/rama-hero.svg)
 
 [Portfolio](https://rama-portfolio-puce.vercel.app)
 
@@ -14,7 +14,7 @@ Earth Guardian AI brings together disaster risk analysis, alerts and volunteer c
 
 ## A year of building
 
-![GitHub contributions](https://ghchart.rshah.org/42bfa8/ram0777-git)
+![GitHub contributions](assets/contribution-snake.svg)
 
 ---
 <sub>Built with curiosity · Always learning</sub>
